@@ -5,7 +5,6 @@ print() is used to display information on the screen. A function can return a va
 2. 
 """
 
-
 """
 Question 1 — Real-life problem
 Imagine you're working in a shop.
