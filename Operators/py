@@ -1,0 +1,83 @@
+
+# Assignment - Bitwise Operators
+# Easy to Advanced Practice
+
+
+# 1. Easy-Medium Bitwise Expressions
+
+print("Q1:", 3 ^ 5 & -9 | 2)
+print("Q2:", 7 & 12 ^ 5)
+print("Q3:", 15 | 6 ^ 3)
+print("Q4:", 8 ^ 4 & 3)
+print("Q5:", 10 | 5 & 7)
+print("Q6:", 14 ^ 9 | 2)
+print("Q7:", 25 & 17 ^ 8)
+print("Q8:", 31 | 12 & 5)
+print("Q9:", 18 ^ 7 | 4)
+print("Q10:", 22 & 13 ^ 9)
+
+
+# 2. Bitwise Operators with Negative Numbers
+
+print("Q11:", 5 ^ -3 & 7)
+print("Q12:", -8 | 6 ^ 2)
+print("Q13:", -5 & 12 | 3)
+print("Q14:", 9 ^ -4 & 15)
+print("Q15:", -10 ^ 7 | 5)
+print("Q16:", -12 & 9 ^ 4)
+print("Q17:", 3 | -6 & 11)
+print("Q18:", -15 ^ 8 & 7)
+print("Q19:", 14 | -9 ^ 5)
+print("Q20:", -20 & 13 | 6)
+
+
+# 3. Mixed Bitwise Operators
+
+print("Q21:", 7 ^ 12 & 5 | 3)
+print("Q22:", 16 | 9 ^ 4 & 7)
+print("Q23:", 25 & 14 ^ 11 | 2)
+print("Q24:", 18 ^ 6 | 9 & 5)
+print("Q25:", 31 & 15 ^ 8 | 4)
+print("Q26:", 11 | 22 & 7 ^ 3)
+print("Q27:", 13 ^ 5 & 10 | 1)
+print("Q28:", 24 & 19 | 7 ^ 2)
+print("Q29:", 17 ^ 12 & 9 | 6)
+print("Q30:", 29 | 14 ^ 3 & 5)
+
+
+# 4. Bitwise Operators with Bit Shifts
+
+print("Q31:", 5 << 2 ^ 3)
+print("Q32:", 16 >> 1 | 5)
+print("Q33:", 7 << 1 & 12)
+print("Q34:", 20 >> 2 ^ 6)
+print("Q35:", 3 << 3 | 7)
+print("Q36:", 64 >> 3 & 5)
+print("Q37:", 9 << 2 ^ 14)
+print("Q38:", 48 >> 2 | 3)
+print("Q39:", 11 << 1 & 15)
+print("Q40:", 100 >> 4 ^ 9)
+
+
+# 5. Advanced Mixed Bitwise Expressions
+
+print("Q41:", (-5 ^ 7) & 12 | 3)
+print("Q42:", 15 ^ (8 & -4) | 6)
+print("Q43:", (-12 | 5) ^ 9 & 7)
+print("Q44:", (25 & 18) ^ (-6 | 3))
+print("Q45:", (~5 & 15) ^ 8)
+print("Q46:", (~12 | 7) & 9)
+print("Q47:", (7 << 2) ^ (-9 & 15))
+print("Q48:", (-16 >> 2) | 5 ^ 3)
+print("Q49:", (31 & ~7) ^ 12)
+print("Q50:", (~10 & 31) | (6 ^ 3))
+
+
+# 6. Additional Operator Precedence Practice
+
+print("Q51:", 3 ^ 5 & 6 | 2)
+print("Q52:", 8 | 4 ^ 2 & 7)
+print("Q53:", 15 & 9 ^ 3 | 1)
+print("Q54:", 7 | 12 & 5 ^ 2)
+print("Q55:", 20 ^ 10 & 7 | 4)
+

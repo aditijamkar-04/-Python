@@ -1,0 +1,322 @@
+
+# Converted from Jupyter Notebook; cell order is preserved.
+# Source notebook: 13.Level2_list_practice.ipynb
+
+
+# 1. Finding Duplicate and Non-Duplicate Elements
+
+# Approach:
+# 1. Traverse the list.
+# 2. Check whether an element occurs more than once.
+# 3. Store each duplicate only once.
+# 4. Store non-duplicate elements separately.
+#
+# Note:
+# res contains elements that occur exactly once.
+# duplicates contains distinct values occurring more than once.
+
+numbers = [10, 20, 10, 30, 20, 40]
+
+res = []
+duplicates = []
+
+for x in numbers:
+
+    if numbers.count(x) > 1 and x not in duplicates:
+        duplicates.append(x)
+
+    elif numbers.count(x) == 1:
+        res.append(x)
+
+print("Duplicate elements:", duplicates)
+print("Non-duplicate elements:", res)
+
+
+# 2. Classifying List Elements as Positive, Negative or Zero
+
+# Positive number: Greater than zero.
+# Negative number: Less than zero.
+# Zero: Neither positive nor negative.
+
+numbers = [-10, 20, 0, 40]
+
+for i in numbers:
+
+    if i > 0:
+        print(i, "is positive")
+
+    elif i < 0:
+        print(i, "is negative")
+
+    else:
+        print(i, "is zero")
+
+
+# 3. Counting Elements Greater Than 20
+
+# Approach:
+# 1. Initialize count to zero.
+# 2. Traverse the list.
+# 3. If an element is greater than 20, increment count.
+# 4. Print the final count.
+
+numbers = [10, 25, 30, 15, 40]
+
+count = 0
+
+for x in numbers:
+
+    if x > 20:
+        count += 1
+
+print("Elements greater than 20:", count)
+
+
+# 4. Finding the Sum of Even Numbers
+
+# Even number: A number divisible by 2.
+# Use the modulo operator (%) to identify even numbers.
+
+numbers = [10, 15, 20, 25, 30]
+
+total = 0
+
+for x in numbers:
+
+    if x % 2 == 0:
+        total += x
+
+print("Sum of even numbers:", total)
+
+
+# 5. Finding the Sum of Odd Numbers
+
+# Odd number: A number that is not divisible by 2.
+# If x % 2 is not equal to zero, the number is odd.
+
+numbers = [10, 15, 20, 25, 30]
+
+total = 0
+
+for x in numbers:
+
+    if x % 2 != 0:
+        total += x
+
+print("Sum of odd numbers:", total)
+
+
+# 6. Counting Even Numbers
+
+# Count the total number of elements divisible by 2.
+
+numbers = [10, 15, 20, 25, 30]
+
+count = 0
+
+for x in numbers:
+
+    if x % 2 == 0:
+        count += 1
+
+print("Count of even numbers:", count)
+
+
+# 7. Counting Odd Numbers
+
+# Count the total number of elements not divisible by 2.
+
+numbers = [10, 15, 20, 25, 30]
+
+count = 0
+
+for x in numbers:
+
+    if x % 2 != 0:
+        count += 1
+
+print("Count of odd numbers:", count)
+
+
+# 8. Creating a List Containing Only Even Numbers
+
+# Approach:
+# 1. Create an empty list.
+# 2. Traverse the original list.
+# 3. Check whether each element is even.
+# 4. Append even elements to the new list.
+
+numbers = [10, 15, 20, 25, 30]
+
+even = []
+
+for x in numbers:
+
+    if x % 2 == 0:
+        even.append(x)
+
+print("Even numbers:", even)
+
+
+# 9. Creating a List Containing Only Odd Numbers
+
+# Approach:
+# 1. Create an empty list.
+# 2. Traverse the original list.
+# 3. Check whether each element is odd.
+# 4. Append odd elements to the new list.
+
+numbers = [10, 15, 20, 25, 30]
+
+odd = []
+
+for x in numbers:
+
+    if x % 2 != 0:
+        odd.append(x)
+
+print("Odd numbers:", odd)
+
+
+# 10. Finding Duplicate Elements
+
+# Approach:
+# 1. Create an empty list called seen.
+# 2. Create another empty list called duplicates.
+# 3. Traverse the original list.
+# 4. If an element is already in seen, add it to duplicates.
+# 5. Otherwise, add it to seen.
+#
+# This approach stores repeated occurrences after the first one.
+
+numbers = [10, 20, 10, 30, 20, 40]
+
+seen = []
+duplicates = []
+
+for x in numbers:
+
+    if x in seen:
+        duplicates.append(x)
+
+    else:
+        seen.append(x)
+
+print("Duplicate occurrences:", duplicates)
+
+
+# 11. Removing Duplicate Elements While Maintaining Order
+
+# Approach:
+# 1. Create an empty list.
+# 2. Traverse the original list.
+# 3. Check whether the element already exists in the new list.
+# 4. Append it only if it is not already present.
+#
+# Original order is maintained.
+
+numbers = [10, 20, 10, 30, 20, 40]
+
+lst = []
+
+for x in numbers:
+
+    if x not in lst:
+        lst.append(x)
+
+print("List without duplicates:", lst)
+
+
+# 12. Finding the Frequency of Every Element
+
+# Frequency means the number of times an element occurs.
+#
+# Approach:
+# 1. Traverse the original list.
+# 2. Check whether the element has already been processed.
+# 3. If not, count its occurrences using count().
+# 4. Print the element and its frequency.
+
+numbers = [10, 20, 10, 30, 20, 10]
+
+freq = []
+
+for x in numbers:
+
+    if x not in freq:
+
+        print(x, "occurs", numbers.count(x), "times")
+
+        freq.append(x)
+
+
+# 13. Finding the Largest Even Number
+
+# Approach:
+# 1. Create an empty list.
+# 2. Store all even numbers in it.
+# 3. Find the maximum element.
+#
+# Validation is added for a list with no even numbers.
+
+numbers = [15, 20, 35, 40, 25, 50]
+
+even = []
+
+for x in numbers:
+
+    if x % 2 == 0:
+        even.append(x)
+
+if len(even) > 0:
+    print("Largest even number:", max(even))
+
+else:
+    print("No even number found")
+
+
+# 14. Finding the Smallest Odd Number
+
+# Approach:
+# 1. Create an empty list.
+# 2. Store all odd numbers in it.
+# 3. Find the minimum element.
+#
+# Validation is added for a list with no odd numbers.
+
+numbers = [15, 20, 35, 40, 25, 50]
+
+odd = []
+
+for x in numbers:
+
+    if x % 2 != 0:
+        odd.append(x)
+
+if len(odd) > 0:
+    print("Smallest odd number:", min(odd))
+
+else:
+    print("No odd number found")
+
+
+# 15. Adding 100 After Every Element Greater Than 20
+
+# Approach:
+# 1. Create an empty result list.
+# 2. Traverse the original list.
+# 3. Append every element to the result list.
+# 4. If the element is greater than 20, append 100 after it.
+
+numbers = [10, 25, 15, 30]
+
+res = []
+
+for x in numbers:
+
+    res.append(x)
+
+    if x > 20:
+        res.append(100)
+
+print("Updated list:", res)
