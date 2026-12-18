@@ -1,4 +1,4 @@
-# Python while Loop
+# Python while Loop:
 # Syntax: 
   while condition:
     statement
